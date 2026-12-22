@@ -17,7 +17,47 @@ The whole game is one file (`index.html`). There is nothing to install or build.
 5. **Parkview Apartments**: fix a deadly open parking floor (a "soft storey") and keep the parking.
 6. **Niigata Quay Tower**: stop a tower tipping when wet sand turns to liquid.
 
-More packs (Sky, Sea & Floating, Mountain & Hill, Ground & Everyday) are coming.
+**Sky pack**
+
+7. **Typhoon Bay Tower**: hang a giant pendulum damper and tune its cable so it calms the tower.
+8. **Central Office Tower**: tie a slim core to the outer columns with outrigger trusses.
+9. **Desert Spire**: shape a supertall tier by tier so the wind's whirlpools stop lining up.
+10. **Riverside Twins**: choose the joints for a skybridge between two towers that sway differently.
+
+**Sea & Floating pack**
+
+11. **Canal Float Home**: pick floats and counterweights so a floating house stays level, even during a party.
+12. **Riverbank Flood House**: give a bungalow a floating base and guide posts so it rises with a flood.
+13. **Lagoon Floating District**: float and moor a whole neighbourhood while the tide rises 2.6 m.
+14. **North Sea Storm Platform**: moor an offshore platform so 4 m storm waves pass under the deck.
+15. **Coral Bay Resort Island**: keep the villas dry through a storm without losing the beach.
+16. **Sail Tower Hotel Island**: armour a small built island against a storm that swings round.
+
+**Mountain & Hill pack**
+
+17. **Clifftop Lodge**: pin two cracked rock wedges with bolts, anchors and drains before a storm.
+18. **Hillside Terrace Village**: hold up three terraces of houses with retaining walls through the monsoon.
+19. **Mountain Road Landslide**: drain and nail a soaked slope so the road stays open.
+20. **Steep Slope Stilt Houses**: choose foundations that stay put while the topsoil creeps downhill.
+21. **Alpine Village Avalanche**: stop a blizzard's avalanches reaching the road and village.
+22. **Arctic Town on Permafrost**: keep warm buildings from thawing the frozen ground for 30 years.
+
+**Ground & Everyday pack**
+
+23. **Ten-Storey Lift Tower**: size the columns so a tall tower carries its floors and a heavy lift machine.
+24. **Grand Lobby Office**: take out two lobby columns and give their weight another path to the ground.
+25. **Sports Hall Roof**: finish a 32 m roof truss and work out which diagonals get pulled and which get pushed.
+26. **City Basement Dig**: dig 8 m down beside an old building without making it sink.
+27. **Riverside Basements**: stop three basements floating up when a flood raises the groundwater.
+28. **New Town on Soft Clay**: keep three buildings level on clay that squeezes for 30 years.
+29. **Four-Storey Office**: a fire starts on the first floor. Keep the smoke back and get all 43 people out.
+
+**Museums & Shapes pack**
+
+30. **Natural History Hall**: hold up a 30 m arch roof with a giant skeleton hanging from it.
+31. **Cliff-Edge Gallery**: reach 14 m out over a cliff without the gallery tipping.
+32. **Glass Atrium Museum**: keep a glass atrium bright but under 29°C on a summer day.
+33. **Tower Wind Tunnel**: reshape a tower so the wind can't rock it, without losing floor space.
 
 ## How to play
 
